@@ -1,0 +1,30 @@
+@media screen and (max-width: 768px) {
+.footer-items{
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 200px;
+}
+.overlay-container{
+    .items{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 50px;
+    }
+}
+}
+@media screen and (min-width: 769px) and (max-width: 1024px) {
+ .footer-items{
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 200px;
+}
+.overlay-container{
+    .items{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 100px;
+    }
+}
+}

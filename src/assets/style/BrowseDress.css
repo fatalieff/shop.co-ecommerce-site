@@ -1,0 +1,16 @@
+@media screen and (max-width: 768px) {
+  .top-boxs {
+    display: flex;
+    flex-direction: column;
+    .box {
+      width: 600px;
+    }
+  }
+  .bottom-boxs {
+    display: flex;
+    flex-direction: column;
+  }
+  .box {
+    width: 600px;
+  }
+}

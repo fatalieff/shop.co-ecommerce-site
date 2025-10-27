@@ -1,0 +1,15 @@
+@import url("https://fonts.googleapis.com/css2?family=Vercetti&display=swap");
+@import url("https://fonts.cdnfonts.com/css/satoshi");
+.vercetti-f {
+  font-family: "Vercetti", sans-serif;
+}
+.satoshi-f {
+  font-family: "Satoshi", sans-serif;
+}
+.w-400 {
+  font-weight: 400;
+}
+
+a {
+  text-decoration: none;
+}

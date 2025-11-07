@@ -4,10 +4,10 @@ import PartyDivImg from "../assets/Frame 64.png";
 import FormalDivImg from "../assets/Frame 62.png";
 import GymDivImg from "../assets/Frame 63.png";
 import "../assets/style/BrowseDress.css";
-import { useNavigate } from "react-router-dom";
+
 
 function browsedressstyle() {
-  const navigate = useNavigate();
+
   return (
     <div className="container bg-[#F0F0F0]  rounded-[40px] p-[60px] w-min h-min">
       <h1 className="vercetti-f font-[800] text-[48px] tracking-[0px] text-center ">

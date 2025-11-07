@@ -11,6 +11,7 @@ import Browsedressstyle from "./components/BrowseDress";
 import Footer from "./components/Footer";
 import DetailPage from "./Pages/DetailPage";
 import coupleImg from "./assets/Rectangle 2.png";
+import Cart from "./components/cart";
 
 function Layout({ data }) {
   return (
@@ -75,6 +76,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Layout data={data} />} />
         <Route path="/product/:id" element={<DetailPage data={data} />} />
+         <Route path="/cart" element={<Cart/>}/>
       </Routes>
     </BrowserRouter>
   );

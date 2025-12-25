@@ -14,7 +14,4 @@ This project is a basic e-commerce frontend built with React and Tailwind CSS. I
 - Axios
 - Tailwind CSS
 
-## Installation
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/yourusername/your-repo.git
+
